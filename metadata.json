@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Sector 01 — Tactical Cover Shooter",
+  "description": "A sleek, mobile-friendly 3D tactical cover-shooter mini-game featuring virtual dual-thumb controls, auto-cover mechanics, telegraphed enemy combat, and synthesized Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
